@@ -2,12 +2,12 @@ import pygame
 
 pygame.init()
 
-# fenster erstellen 
+#fenster erstellen 
 resolution = (1024, 768)
 pygame.display.set_mode(resolution)
 
 #player (object)
-
+pygame.Rect(20, 20, 100, 100)
 
 
 
