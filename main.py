@@ -13,7 +13,7 @@ player = pygame.Rect(20, 20, 100, 100)
 
 
 #gamelop
-while True: 
+while True:  
     
     #event handler 
     events = pygame.event.get()
@@ -22,3 +22,5 @@ while True:
            exit()
 
 
+    #makeframe
+    
